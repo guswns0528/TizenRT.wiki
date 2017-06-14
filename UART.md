@@ -1,0 +1,4 @@
+- Universal Asynchronous Reciver Transmitter
+- 자료 형태, 신호 방식, 전송 속도 등을 UART외부의 드라이버를 통해 제어 가능하다.
+- 제공된 FT232RL칩을 통해 전송하면 pc의 USB로 보내지고 가상 serial driver를 통해 pc와 직렬 통신이 가능하다.
+- GPIO핀을 설정해 인터럽트를 등록해서 PC에서 오는 데이터들을 수신, GPIO핀에 써서 송신한다.
