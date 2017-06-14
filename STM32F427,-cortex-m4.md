@@ -1,0 +1,4 @@
+- STMicroElectronics사의 STM32F427 mcu가 보드에 실장되어 있다.
+- 192 KB Flash Memory, 2MB Flash Memory를 가지고 있다.
+- LCD interface, DMA, Timer, I2C interface, SPI interface, UART interface등을 가지고 있지만 이 프로젝트에서는 대부분은 사용하지 않고 UART를 통해 컴퓨터와 통신이 가능할 정도의 기능만 사용할 예정이다.
+- 내부적으로 설정에 사용하는 register들이 memory mapped IO방식으로 되어 있어서 특정 메모리 영역에 쓰고 읽는 방식으로 GPIO, UART interface들을 설정 가능하다. 또한 GPIO핀들도 마찬가지로 memory mapped IO방식으로 되어 있고 데이터 전송/수신 등을 처리 가능하다.
