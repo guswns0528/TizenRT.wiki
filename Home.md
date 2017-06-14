@@ -12,10 +12,7 @@ portin TizenRT to Quail Board
 - OS : Linux or Cygwin
 - ARM Cross-compile Toolchain build → TizenRT compile
 
-## Implementation Spec
-- [Input/Output Interface]()
-- [Inter Module Communication Interface]()
-- [Modules]()
+## [Implementation](https://github.com/guswns0528/TizenRT/wiki/Implementation)
 
 ## References
 - [임베디드 관련 블로그](http://recipes.egloos.com/)
