@@ -3,10 +3,10 @@ portin TizenRT to Quail Board
 
 ## Background Studies
 - [Quail Board](https://github.com/guswns0528/TizenRT/wiki/Quail-Board)
-- [TizenRT Structure]()
-- [NuttX Structure]()
-- [STM32F427, cortex-m4]()
-- [UART]()
+- [TizenRT Structure](https://github.com/guswns0528/TizenRT/wiki/TizenRT-Structure)
+- [NuttX Structure](https://github.com/guswns0528/TizenRT/wiki/Nuttx-Structure)
+- [STM32F427, cortex-m4](https://github.com/guswns0528/TizenRT/wiki/STM32F427,-cortex-m4)
+- [UART](https://github.com/guswns0528/TizenRT/wiki/UART)
 
 ## Environment
 - OS : Linux or Cygwin
