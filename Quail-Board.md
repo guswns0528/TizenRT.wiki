@@ -11,3 +11,4 @@
 - 8MB External Flash
 - LED 3개
 - USB connector
+- [pinout](http://133.130.106.246:8081/quail_pinout.pdf)
