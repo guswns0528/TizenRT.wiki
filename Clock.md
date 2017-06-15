@@ -1,4 +1,6 @@
-- Reference Manual 6.3.2 참고
+- PLL 회로
+  - ![pll divider](http://www.rfdh.com/bas_rf/begin/images/pll_all2.gif)
+  - Reference Manual 6.3.2 참고
   - f(VCO clock) = f(PLL clock input) × (PLLN / PLLM)
   - f(PLL general clock output) = f(VCO clock) / PLLP
   - f(USB OTG FS, SDIO, RNG clock output) = f(VCO clock) / PLLQ
