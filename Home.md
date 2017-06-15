@@ -15,7 +15,7 @@ portin TizenRT to Quail Board
 ## Implementation
 - [Overall](https://github.com/guswns0528/TizenRT/wiki/Overall)
 - [GPIO&Serial](https://github.com/guswns0528/TizenRT/wiki/GPIO&Serial)
-- [APB, RCC](https://github.com/guswns0528/TizenRT/wiki/APB)
+- [APB](https://github.com/guswns0528/TizenRT/wiki/APB)
 - [Clock](https://github.com/guswns0528/TizenRT/wiki/Clock)
 - [dfu mode](https://github.com/guswns0528/TizenRT/wiki/dfu-mode)
 
